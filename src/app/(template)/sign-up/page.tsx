@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { SignUp } from "@/components/dark-admin/auth";
+import { SignUp } from "@/components/orion/auth";
 
 export const metadata: Metadata = { title: "Sign up" };
 

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Sales } from "@/components/dark-admin/sales";
+import { Sales } from "@/components/orion/sales";
 
 export const metadata: Metadata = { title: "Sales" };
 

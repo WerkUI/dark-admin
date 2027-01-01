@@ -2,7 +2,7 @@ import type { ThemeMenuScheme } from "@/components/ui/theme-menu";
 
 const nebulaGradient = "linear-gradient(#b026e0, #5030ff)";
 
-/** The colours of Dark Admin, in light and dark. Change the values to make it your brand. */
+/** The colours of Orion, in light and dark. Change the values to make it your brand. */
 export const nebula = {
   id: "nebula",
   name: "Nebula",

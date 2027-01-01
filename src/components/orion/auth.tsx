@@ -12,7 +12,7 @@ export function SignIn() {
   const open = useOpenDashboard();
   return (
     <AuthForm
-      description="Sign in to your Acme account."
+      description="Sign in to your Orion account."
       providers={useProviders()}
       forgotHref={`${base}/forgot-password`}
       switchHref={`${base}/sign-up`}

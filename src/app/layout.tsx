@@ -6,8 +6,8 @@ const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: { default: "Dark Admin", template: "%s | Dark Admin" },
-  description: "A dashboard template for Next.js: analytics, sales, e-commerce, sign in, sign up and forgot password, in dark and light.",
+  title: { default: "Orion", template: "%s | Orion" },
+  description: "A free dark admin dashboard template for Next.js: analytics, sales, e-commerce, sign in, sign up and forgot password, in dark and light.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

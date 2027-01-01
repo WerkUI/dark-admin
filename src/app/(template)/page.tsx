@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Analytics } from "@/components/dark-admin/analytics";
+import { Analytics } from "@/components/orion/analytics";
 
 export const metadata: Metadata = { title: "Analytics" };
 

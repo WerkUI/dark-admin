@@ -23,7 +23,7 @@ import { buttonStyle, Logo } from "./ui";
 
 /** Folder of the pages inside app. Change it when you move them, or leave it empty when they sit at the top of app. */
 const root = "";
-const modeKey = "dark-admin-mode";
+const modeKey = "orion-mode";
 
 /** Address of the start page, wherever the folder sits in app. */
 export function useBase() {
@@ -59,7 +59,7 @@ function ModeMenu() {
   return (
     <ThemeMenu
       schemes={[nebula]}
-      storageKey="dark-admin-scheme"
+      storageKey="orion-scheme"
       mode={dark ? "dark" : "light"}
       onModeChange={setMode}
       className="shrink-0"
@@ -85,7 +85,7 @@ const account = [
 ];
 
 /** The frame around every page: the sidebar for the dashboards, the split screen for the account pages. */
-export function DarkAdminLayout({ children }: { children: React.ReactNode }) {
+export function OrionLayout({ children }: { children: React.ReactNode }) {
   const [query, setQuery] = React.useState("");
   const base = useBase();
   const page = usePathname().slice(base.length).replace(/\/$/, "");

@@ -22,7 +22,7 @@ export function AuthShell({ page, base, menu, children }: { page: string; base: 
           {menu}
         </div>
         <main className="flex flex-1 items-center justify-center">{children}</main>
-        <p className="text-sm text-muted-foreground max-sm:text-center">© 2026 Acme</p>
+        <p className="text-sm text-muted-foreground max-sm:text-center">© 2026 Orion</p>
       </div>
       <div className="relative hidden min-w-0 flex-col justify-between gap-12 overflow-hidden rounded-2xl bg-primary bg-[image:var(--highlight-image,none)] p-10 text-primary-foreground lg:flex xl:p-14">
         <div>

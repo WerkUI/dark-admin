@@ -1,5 +1,5 @@
-import { DarkAdminLayout } from "@/components/dark-admin/layout";
+import { OrionLayout } from "@/components/orion/layout";
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <DarkAdminLayout>{children}</DarkAdminLayout>;
+  return <OrionLayout>{children}</OrionLayout>;
 }
